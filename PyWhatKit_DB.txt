@@ -1,0 +1,5 @@
+Date: 19/11/2025
+Time: 20:53
+Phone Number: +5575981109252
+Message: Olá! Esta é uma mensagem de teste enviada por automação em Python (pywhatkit).
+--------------------
